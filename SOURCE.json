@@ -29,9 +29,9 @@
   "localFiles": {
     ".github/workflows/compatibility.yml": "7e8c2263e1d100283fa37ea9e335a36ac5d8789b1bfbd98287e214eaf580960a",
     ".gitignore": "4e95bf0d55b22a6083a453532101145acc62ea43a26a34a331961d562d455e88",
-    "INSTALL.md": "b4c826692c69313ce636e7063e16adea876e6c7dced2fbe3ea885d06a984746b",
-    "README.md": "17322897a126329e651ed5ef1c5a77e954e735b398586b8d950febbcdb3a2a1f",
-    "SKILL.md": "63ed5130568d538f91a188d517419c22f20223c4881337b6e6cc19c97cd90999",
+    "INSTALL.md": "54c80623b54c565065247b8e09143ccd574236e7474f1fd4ef6510a740267f31",
+    "README.md": "30d71622eb8e2df799b0cef935b291865040f55780a31c8e5f752d2e66dc0eea",
+    "SKILL.md": "3766e79b402ab8b8461dcb5dfa0a0a16dbecabcca6427209417ac447dd13622d",
     "VERSION.txt": "d0176718bd214ce8474c06ed61c395ca113fdfc2acdd86d9aa9933b40d9b561e",
     "agents/openai.yaml": "81652d48105e11dea016a05f1415bc71cf010eae7047e07ffe05d781c2490ebe",
     "assets/default-look.json": "6ffa0451a848a9bed2524aba86de7a3e9a548ef96d7bac0ed085465758fa0e85",
@@ -43,24 +43,25 @@
     "docs/验证范围.md": "33b5cd11dd17d02f6f0a6c93a093481e4bb32466ea8b6c34b5112d623baa1450",
     "references/产品介绍视频.md": "f712f9aa5c11a2a29f1dedb426fe9c2384183e321023bf582e80f97954ea5f76",
     "references/剪辑Agent.md": "a5af4dc7d1c384b01d7486922798948e5269e6c8bee01edf772b930fa884cfb1",
-    "references/剪辑执行标准.md": "182b8438c8a1f32ff2158fae3269d04e0c38ca22343bc4038462f9f44a712302",
+    "references/剪辑执行标准.md": "4b490587e2551bd488c849e8f982a602673f43c10b21bd7a615b9db3ffb2bab7",
     "references/动画类型与分镜方法.md": "300ea8c80b75b8d8be3ea7459672b001ed46067b045a00480ce6dad5b52c0126",
     "references/动画视频制作.md": "3c06c617eb74342bdbbc5e398944d2a6a5b96295111e3467a428916510bd95c0",
     "references/双系统使用.md": "c170cf18cc08b81bc3d230caa4a6d8fc60c399aad2a7b53e47620bb538bf1cc3",
-    "references/口播剪辑.md": "30ac32d7da7dd77a4211252ac800f3fc6bed438d42c15618642560d725e19db9",
+    "references/口播剪辑.md": "0254d99cf32d0ad0cf19411dfa9c9a9ef8fd81851ac411242aec5a5ce91fef8a",
     "references/字幕批量质检与执行记录.md": "6a780e0a02acf5b3de85b195c646ed539a151e8910bbe31506a4d813760a1359",
     "references/常见问题与局部返修.md": "73d65f9210fc9430a6524206704f50930383bae0be2a554b7f6f5d02ba5e25d4",
     "references/最终工程交付.md": "24bac18ed1e1baa0be7c3a41a951aadb5a84cb0bae729bb9a07c5f5de9ecc108",
     "references/横屏拍摄内容双版本剪辑.md": "918052e81e309d9feda4dc7352e5620bb4c9ec105ba58c638ea322a4f0eac829",
     "references/环境与工具.md": "dc0fe022321835b50341acdc57eb4bab6236afeb9591d0503e493b4f505b949c",
     "references/用户配置与声音.md": "60dfdffc55fe1194ce3829ab88c69deb19c21abc111fb128f6af3c2eba524b6a",
+    "references/白栏竖屏口播.md": "d12b95bdd79287c9327d1ab454a71a98782022cf1e48839393e89afe93d58b2c",
     "references/直播切片剪辑.md": "e249caa5b44ee8ab06ad45f1fba7b15bf0743ef326f922b82b26103c9dfd21b0",
     "references/脚本操作与数据格式.md": "dacea11fbb7a5ae03b9862434efb2811406e4ff2f45dd54db743203d9012459e",
     "references/自主操作与成片防错.md": "8d00b1c546495fa20790eda099cb3a58f7ad1ed048dd816a0330c071c8d2259d",
     "references/访谈剪辑.md": "04d3b715f21160e748bc428615b82918ed3bc8cbc318dfdf774ddf2567ecec7b",
     "references/路由与检查点.md": "6daa23f9ccaa71ef7628c181ab68898c28236eb2fe0fa1be72441e862d672b14",
     "references/首次上手与依赖.md": "48d5ba0d2a969e526765f27f2671d2e96bba94c58a8b516438dd210fcadc8121",
-    "references/默认效果与调整.md": "8ccee96a17c199f6be86895dfecc5639367940048babc28846923b45e57c3675",
+    "references/默认效果与调整.md": "e8428c2077ba70f9ccda415b43ab44a97ccbf40618a8d0a0d8bc1a651260c94d",
     "scripts/check_media_integrity.py": "de2a76321e7cf8c47a48b6b4625f0e6645ea6156ad6205420bbe448436c8fb16",
     "scripts/check_subtitle_render.py": "cf05a720eb4f5d614ed753f392c21c4f8a93fc7b3143271c391588a1b49068c3",
     "scripts/check_subtitle_width.py": "8f38353506071441c7c26fd8310a80b5d6206a9fa88e5d96ee9f456060f36a9f",
@@ -114,5 +115,11 @@
       "skills/hanxu-talking-head-edit/references/动画视频制作.md": "ad3a37b464510bb8c25c9349d40ff065a4fb5a60ee8088a79b5415e76ec41115",
       "skills/hanxu-talking-head-edit/references/剪辑执行标准.md": "850a0bb5665f19b3b55e4f99dbae9b21cf22af3e4b042b09acb3be4d0aa2ee75"
     }
+  },
+  "forkRevision": {
+    "repository": "https://github.com/JayHo1990/koubo-skill",
+    "baseVersion": "0.7.2",
+    "date": "2026-12-02",
+    "scope": "White-panel portrait talking-head layout, subtitle emphasis and entrance motion, A-roll reframing, and rendered review."
   }
 }
