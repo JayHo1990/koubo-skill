@@ -43,7 +43,7 @@
     "docs/验证范围.md": "33b5cd11dd17d02f6f0a6c93a093481e4bb32466ea8b6c34b5112d623baa1450",
     "references/产品介绍视频.md": "f712f9aa5c11a2a29f1dedb426fe9c2384183e321023bf582e80f97954ea5f76",
     "references/剪辑Agent.md": "a5af4dc7d1c384b01d7486922798948e5269e6c8bee01edf772b930fa884cfb1",
-    "references/剪辑执行标准.md": "4b490587e2551bd488c849e8f982a602673f43c10b21bd7a615b9db3ffb2bab7",
+    "references/剪辑执行标准.md": "2a53f80f34c2f6f52351f787d3d5636e2757859d09325663b03103356b12c509",
     "references/动画类型与分镜方法.md": "300ea8c80b75b8d8be3ea7459672b001ed46067b045a00480ce6dad5b52c0126",
     "references/动画视频制作.md": "3c06c617eb74342bdbbc5e398944d2a6a5b96295111e3467a428916510bd95c0",
     "references/双系统使用.md": "c170cf18cc08b81bc3d230caa4a6d8fc60c399aad2a7b53e47620bb538bf1cc3",
@@ -54,7 +54,7 @@
     "references/横屏拍摄内容双版本剪辑.md": "918052e81e309d9feda4dc7352e5620bb4c9ec105ba58c638ea322a4f0eac829",
     "references/环境与工具.md": "dc0fe022321835b50341acdc57eb4bab6236afeb9591d0503e493b4f505b949c",
     "references/用户配置与声音.md": "60dfdffc55fe1194ce3829ab88c69deb19c21abc111fb128f6af3c2eba524b6a",
-    "references/白栏竖屏口播.md": "d12b95bdd79287c9327d1ab454a71a98782022cf1e48839393e89afe93d58b2c",
+    "references/白栏竖屏口播.md": "c517b42f7631de61903cdea5c1dc45f4ffdf65a53b725944ccfabd2e563196cc",
     "references/直播切片剪辑.md": "e249caa5b44ee8ab06ad45f1fba7b15bf0743ef326f922b82b26103c9dfd21b0",
     "references/脚本操作与数据格式.md": "dacea11fbb7a5ae03b9862434efb2811406e4ff2f45dd54db743203d9012459e",
     "references/自主操作与成片防错.md": "8d00b1c546495fa20790eda099cb3a58f7ad1ed048dd816a0330c071c8d2259d",
@@ -120,6 +120,6 @@
     "repository": "https://github.com/JayHo1990/koubo-skill",
     "baseVersion": "0.7.2",
     "date": "2026-12-02",
-    "scope": "White-panel portrait talking-head layout, subtitle emphasis and entrance motion, A-roll reframing, and rendered review."
+    "scope": "White-panel portrait talking-head layout, verified heavy type, reference-based caption motion, A-roll reframing, and rendered review."
   }
 }
